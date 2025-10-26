@@ -1,0 +1,6 @@
+.venv
+info/
+results/
+drafts/
+__pycache__
+logs/
